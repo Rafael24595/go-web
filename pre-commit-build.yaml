@@ -33,4 +33,5 @@ hooks:
         target: golang/sh
         name: run-tests.sh
         flags:
+          - vt=g_ast_dbg
           - c
